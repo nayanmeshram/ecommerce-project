@@ -22,3 +22,18 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment Variables
+.env
+
+# Uploads
+server/uploads
+
+
+
+# Dependencies
+node_modules
+
+
+server/node_modules
+client/node_modules
